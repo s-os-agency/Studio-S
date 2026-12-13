@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Designer of Designers",
+      "hasCanvas": false,
+      "bodyTextLen": 1353,
+      "bodyTextHash": "bc66875e00bc3cc54114b8f7316e69168e235ca7c32cf6d9c970f613414647b7",
+      "bodyTextPrefix": "THE DESIGNER OF DESIGNERS UPGRADE 1.0 BRIEF UPGRADED STUDIO OUTC",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Designer of Designers",
+      "hasCanvas": false,
+      "bodyTextLen": 1353,
+      "bodyTextHash": "bc66875e00bc3cc54114b8f7316e69168e235ca7c32cf6d9c970f613414647b7",
+      "bodyTextPrefix": "THE DESIGNER OF DESIGNERS UPGRADE 1.0 BRIEF UPGRADED STUDIO OUTC",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

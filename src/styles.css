@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stage: #93a8af;
+  --color-ink: #111111;
+  --color-gold: #c9a36a;
+  --color-ivory: #f4ecdf;
+  --color-mist: #c8baa4;
+  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+  --font-sans: "Outfit", system-ui, sans-serif;
+  --tracking-brand: 0.28em;
+  --leading-display: 0.9;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-stage);
+    color: var(--color-ivory);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: var(--color-stage);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@utility kicker {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: var(--tracking-brand);
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.foil {
+  background:
+    radial-gradient(
+      120% 80% at 78% 0%,
+      color-mix(in srgb, var(--color-gold) 18%, transparent),
+      transparent 46%
+    ),
+    linear-gradient(
+      165deg,
+      color-mix(in srgb, var(--color-ivory) 7%, var(--color-ink)),
+      var(--color-ink) 64%
+    );
+}
+
+.orb {
+  background: radial-gradient(
+    circle at 34% 30%,
+    var(--color-ivory),
+    var(--color-gold) 26%,
+    color-mix(in srgb, var(--color-ink) 80%, var(--color-gold)) 68%
+  );
+  box-shadow:
+    inset -12px -16px 28px color-mix(in srgb, var(--color-ink) 55%, transparent),
+    0 0 40px color-mix(in srgb, var(--color-gold) 18%, transparent);
+}
+
+.board-shadow {
+  box-shadow: 0 28px 70px color-mix(in srgb, var(--color-ink) 38%, transparent);
+}
+
+.rise {
+  animation: rise 560ms ease-out both;
+}
+
+.rise-2 {
+  animation-delay: 80ms;
+}
+.rise-3 {
+  animation-delay: 160ms;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
