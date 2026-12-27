@@ -33,7 +33,7 @@ contract only (size, lockup, wiring).
    **Last resort only** (no `imagine_text_to_image` and no xAI Images API): stay
    on whatever canvas you have and keep the entire title block inside the
    **middle half** of the frame height, with the crop-clipping check in
-   step 6 as the gate.
+   step 6 for crop correction.
 2. **Bake the title in like a game cover.** Store-page covers (Stardew Valley,
    Cuphead) lead with a short stylized logo-type title. Put the exact app name
    in quotes in the prompt; 1–3 strong words; optional short tagline under the
@@ -98,7 +98,7 @@ contract only (size, lockup, wiring).
    ```
 
    **Read back the final `public/og.jpg`, not the pre-crop raw** — the crop
-   is where clipping happens. This is a **hard gate, not an impression**:
+   is where clipping happens. Use this concrete visual criterion:
    if any title glyph touches a frame edge or is visibly cut, the card is
    **rejected** — do not ship it, whatever else is right about it. Fix the
    ratio (step 1) or regenerate with the width bound restated; a shipped
