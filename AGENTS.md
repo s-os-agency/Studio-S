@@ -259,7 +259,7 @@ changes. Revive, reboot-wipe and the `startup.sh` worked example:
    needed), then run `sh /workspace/startup.sh` so the dev server is up in the
    background; leave it up. Never start Vite directly — that bypasses the env
    wrapper the build and preview use (§ `/workspace/startup.sh`).
-5. **As soon as the source is stable, background the build gates.** Kick off
+5. **As soon as the source is stable, start the build and type checks in parallel.** Kick off
    `npm run build` and `npm run typecheck` **in parallel, in background
    terminals**, and do step 7 against the dev server while they run — the
    critical path is max(build, browser QA), not the sum. Both must pass before
