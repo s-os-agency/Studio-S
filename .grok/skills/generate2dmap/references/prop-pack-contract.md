@@ -24,7 +24,7 @@ Avoid prop packs for:
 - props that are too wide/tall for equal square cells
 - props that must line up exactly with collision, walkable edges, build pads, doorways, gate openings, checkpoints, hazards, exits, or engine editor handles
 
-## Asset Strategy Gate
+## Asset Strategy
 
 Classify every object before choosing a generation shape:
 
