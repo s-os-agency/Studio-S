@@ -33,14 +33,14 @@ Convert a **base 2D character image** into **dense animation sprites** using Gro
 base still → imagine_image_to_video (in-place motion) → extract frames → chroma key → sample/normalize → strip / grid / GIF
 ```
 
-## Platform gate (read first)
+## Supported platforms
 
 | Runtime | Supported? |
 | --- | --- |
 | **Grok Build** (xAI) | **Yes** — requires an image generator + an image→video tool |
 | Codex / Claude / other agents | **No** — they lack Grok video tools. Tell the user this skill is Grok Build only and offer `$generate2dsprite` instead |
 
-**Gate on the capability, not the exact tool name.** Image generation appears
+**Use the capability, not the exact tool name.** Image generation appears
 as `imagine_text_to_image` / `imagine_image_to_image`; video as `imagine_image_to_video`
 or (legacy) `generate_video`. Use whichever pair your tool list has. Stop and
 explain only when you have no image→video tool at all. Do not fake motion with
@@ -146,7 +146,7 @@ Mandatory motion constraints in the prompt:
 Copy the returned video `file_path` to
 `<out_dir>/video/<name>-<duration>s.mp4`.
 
-If video tools are unavailable, stop (platform gate).
+If video tools are unavailable, continue independent preparation and report the specific unsupported video step.
 
 ### 4. Extract + chroma + sample (local script)
 
