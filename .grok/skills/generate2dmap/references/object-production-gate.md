@@ -1,4 +1,4 @@
-# Post-Reference Object Production Gate
+# Post-Reference Object Production
 
 An in-world reference mockup is never the final deliverable by itself. After generating `dressed-reference` or `stage-reference`, continue with:
 
